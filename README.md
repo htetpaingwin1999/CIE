@@ -3,6 +3,6 @@ This repository contains my assignments, labs, and projects completed during the
 
 ## Projects
 
-- Geolocation Routing Project
-- poc-vpc-peering-terraform-vcs
-- aws-ssm-sessionmanager-demo
+① Geolocation Routing Project
+② poc-vpc-peering-terraform-vcs
+③ aws-ssm-sessionmanager-demo
