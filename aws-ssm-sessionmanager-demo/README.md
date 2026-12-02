@@ -191,3 +191,10 @@ Once Systems Manager detects that the agent is offline, the command returns `Tar
 3. **The VPC endpoint accepts the connection.** The security group attached to the endpoint network interface allows inbound TCP 443 from the EC2 security group. Security groups are stateful, so return traffic is allowed automatically.
 4. **The local computer requests a session.** The AWS CLI sends `aws ssm start-session`, and AWS checks whether the CLI profile's IAM identity has permission to start the session.
 5. **Session Manager opens the shell.** The local plugin and the SSM Agent connect to the Session Manager service. The service relays shell input and output between the local computer and EC2 over encrypted channels.
+
+### Session Manager vs. SSH Bastion Host
+
+| Option | Pros | Cons | Extra AWS Costs |
+| --- | --- | --- | --- |
+| Session Manager | IAM-based access. No inbound SSH port or SSH key for a standard shell. No bastion to maintain. | Requires a running SSM Agent and connectivity to Systems Manager. | No additional Session Manager fee for EC2. Interface endpoints in this demo are billed per hour per AZ, plus data processing. |
+| SSH Bastion Host | Works with standard SSH tools and can provide backup access if the SSM Agent is down. | Requires inbound SSH rules, SSH credential management, and bastion maintenance. | Bastion EC2 compute, EBS storage, and a public IPv4 charge if used. |
