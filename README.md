@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Install the AWS Session Manager Plugin
 
 The Session Manager plugin lets the AWS CLI open interactive sessions to EC2 instances through AWS Systems Manager.
@@ -191,3 +192,12 @@ Once Systems Manager detects that the agent is offline, the command returns `Tar
 3. **The VPC endpoint accepts the connection.** The security group attached to the endpoint network interface allows inbound TCP 443 from the EC2 security group. Security groups are stateful, so return traffic is allowed automatically.
 4. **The local computer requests a session.** The AWS CLI sends `aws ssm start-session`, and AWS checks whether the CLI profile's IAM identity has permission to start the session.
 5. **Session Manager opens the shell.** The local plugin and the SSM Agent connect to the Session Manager service. The service relays shell input and output between the local computer and EC2 over encrypted channels.
+=======
+# CIE
+This repository contains my assignments, labs, and projects completed during the CIE program.
+
+## Projects
+
+- Geolocation Routing Project
+- 
+>>>>>>> 217e6d4e65be1e4c36cc2b42034d2ed8dadc1488
