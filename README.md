@@ -8,3 +8,7 @@ This repository contains my assignments, labs, and projects completed during the
 ② poc-vpc-peering-terraform-vcs
 
 ③ aws-ssm-sessionmanager-demo
+
+④pov-packer
+
+⑤aws-sessionmanager-s3-gatewayendpoint
