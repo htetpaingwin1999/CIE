@@ -12,3 +12,5 @@ This repository contains my assignments, labs, and projects completed during the
 ④pov-packer
 
 ⑤aws-sessionmanager-s3-gatewayendpoint
+
+⑥endpoint-sharing
